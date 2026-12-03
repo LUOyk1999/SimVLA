@@ -81,11 +81,13 @@ cd evaluation/libero
 If you find our codes useful, please consider citing our work
 
 ```
-@article{luo2026simvla,
-  title={SimVLA: A Simple VLA Baseline for Robotic Manipulation},
-  author={Luo, Yuankai and Chen, Woping and Liang, Tong and Wang, Baiqiao and Li, Zhenguo},
-  journal={arXiv preprint arXiv:2602.18224},
-  year={2026}
+@inproceedings{
+luo2026simvla,
+title={Sim{VLA}: Attributing Gains in {VLA} Models Through Controlled Ablation},
+author={Yuankai Luo and Woping Chen and Tong Liang and Zhenguo Li},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=VMuUVQecnd}
 }
 ```
 
