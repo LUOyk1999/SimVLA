@@ -1,4 +1,4 @@
-# SimVLA: A Simple VLA Baseline for Robotic Manipulation
+# SimVLA: Attributing Gains in VLA Models Through Controlled Ablation
 
 | **Paper** | **Website** | **Model & Data** |
 | :------------------: | :-----------------------: | :---------------------: |
